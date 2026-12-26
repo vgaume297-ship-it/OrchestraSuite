@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "description": "Coefficients de départ pour équilibrer les pupitres après alignement du niveau perçu.",
+    "reference_unit": "Le poids 1 correspond à un gain de 0 dB dans la nuance choisie",
+    "important": "Les tables forte et piano sont indépendantes. Comparez les instruments à l’intérieur d’une même nuance.",
+    "regle_de_base": "Les rapports d’équilibre s’inspirent des Principes d’orchestration de Rimski-Korsakov. Les cas particuliers sont des estimations propres à l’application.",
+    "caveats": [
+      "Les coefficients portent sur les pupitres indiqués. Le nombre de musiciens et la prise de son modifient l’équilibre.",
+      "Sans indication pour la nuance piano, le gain reste neutre.",
+      "Les indications de timbre de Koechlin et de Lange ne constituent pas des mesures de niveau."
+    ]
+  },
+  "korsakov_forte": {
+    "trumpet": 1.0,
+    "trombone": 1.0,
+    "tuba": 1.0,
+    "horn": 0.5,
+    "clarinet": 0.25,
+    "oboe": 0.25,
+    "flute": 0.25,
+    "bassoon": 0.25,
+    "strings_section_full": 0.5,
+    "_note": "strings_section_full désigne un pupitre entier de cordes, par exemple tous les premiers violons."
+  },
+  "korsakov_piano": {
+    "trumpet": 1.0,
+    "trombone": 1.0,
+    "tuba": 1.0,
+    "horn": 1.0,
+    "clarinet": 1.0,
+    "oboe": 1.0,
+    "flute": 1.0,
+    "bassoon": 1.0,
+    "strings_section_full": 1.0,
+    "_note": "strings_section_full désigne un pupitre entier de cordes, par exemple tous les premiers violons."
+  },
+  "korsakov_special_cases": {
+    "_note": "Estimations de départ à contrôler à l’écoute pour la nuance forte.",
+    "vocal_system_caveat": "L’échelle des voix est arbitraire. Elle dépend de l’effectif, du texte et du registre.",
+    "strings_pizzicato": {
+      "weight_estimate": 0.2,
+      "basis": "Cordes pincées. Contrôler la présence des attaques au milieu des pupitres tenus."
+    },
+    "strings_col_legno": {
+      "weight_estimate": 0.2,
+      "basis": "La frappe de l’archet produit un son bref. Vérifier la lisibilité du rythme à faible volume."
+    },
+    "piano_soft": {
+      "weight_estimate": 0.2,
+      "basis": "Accompagnement discret. Vérifier le niveau des notes isolées et la durée de la pédale."
+    },
+    "celesta": {
+      "weight_estimate": 0.2,
+      "basis": "Le registre aigu reste perceptible à faible niveau. Comparer les attaques avec les bois."
+    },
+    "glockenspiel": {
+      "weight_estimate": 1.8,
+      "basis": "Les attaques aiguës peuvent ressortir du mix. Vérifier les accents avant de retenir ce gain."
+    },
+    "bells": {
+      "weight_estimate": 1.8,
+      "basis": "Tenir compte de la résonance des cloches et du chevauchement des frappes."
+    },
+    "xylophone": {
+      "weight_estimate": 1.8,
+      "basis": "Vérifier la place des attaques sèches dans les passages rapides."
+    },
+    "timpani": {
+      "weight_estimate": 1.6,
+      "basis": "La résonance dépend de l’accord et des baguettes. Contrôler ensemble les roulements et les coups isolés."
+    },
+    "saxophone_alto_tenor": {
+      "weight_estimate": 0.35,
+      "basis": "Valeur commune à l’alto et au ténor. Ajuster selon la projection du registre et la présence de sourdines dans les cuivres."
+    },
+    "saxophone_baryton_basse": {
+      "weight_estimate": 0.35,
+      "basis": "Vérifier la lisibilité de la ligne grave avec le tuba et les contrebasses."
+    },
+    "piano_orchestral": {
+      "weight_estimate": 0.2,
+      "basis": "Point de départ pour un piano intégré à l’orchestre. Ajuster pour une partie concertante."
+    },
+    "harp": {
+      "weight_estimate": 0.2,
+      "basis": "Comparer les arpèges isolés et les glissandos avec le reste du pupitre."
+    },
+    "organ": {
+      "weight_estimate": 0.4,
+      "basis": "La registration et la salle déterminent la portée des accords. Revoir la valeur à chaque changement de jeux."
+    },
+    "cymbals": {
+      "weight_estimate": 1.3,
+      "basis": "Comparer les crêtes à l’impact et le niveau pendant la décroissance."
+    },
+    "gong": {
+      "weight_estimate": 1.1,
+      "basis": "La résonance peut dominer après l’impact. Écouter la fin de chaque frappe."
+    },
+    "tam_tam": {
+      "weight_estimate": 1.3,
+      "basis": "Surveiller l’accumulation d’énergie dans le grave et la durée du crescendo."
+    },
+    "bass_drum": {
+      "weight_estimate": 1.7,
+      "basis": "Contrôler la marge de crête sur les coups les plus forts et le recouvrement avec les basses."
+    },
+    "triangle": {
+      "weight_estimate": 1.5,
+      "basis": "Écouter le triangle avec les autres percussions aiguës pour éviter un accent trop marqué."
+    },
+    "voice_solo": {
+      "weight_estimate": 0.35,
+      "basis": "Vérifier l’intelligibilité des paroles dans les passages les plus chargés."
+    },
+    "choir_female": {
+      "weight_estimate": 0.4,
+      "basis": "Ajuster selon le nombre de chanteuses, le registre et la distance des microphones."
+    },
+    "choir_male": {
+      "weight_estimate": 0.45,
+      "basis": "Contrôler la diction dans le médium grave, surtout en présence de cors et de violoncelles."
+    },
+    "choir_mixed": {
+      "weight_estimate": 0.5,
+      "basis": "Point de départ pour un chœur complet sur une seule piste. Équilibrer les voix séparées avant le bus."
+    },
+    "saxophone_soprano": {
+      "weight_estimate": 0.3,
+      "basis": "Surveiller les notes aiguës exposées, notamment dans les doublures avec les bois."
+    },
+    "tambour_militaire": {
+      "weight_estimate": 1.45,
+      "basis": "Vérifier le contraste entre roulements et accents sur une partie de tambour."
+    },
+    "crotales_cymbales_antiques": {
+      "weight_estimate": 1.5,
+      "basis": "Le son aigu persiste après l’attaque. Ajuster sur des notes suffisamment espacées."
+    },
+    "marimba": {
+      "weight_estimate": 1.15,
+      "basis": "Tenir compte des différences de résonance entre les lames graves et aiguës."
+    },
+    "wood_block": {
+      "weight_estimate": 1.2,
+      "basis": "Ajuster à partir des accents courts, que la mesure intégrée peut sous-représenter."
+    },
+    "castagnettes": {
+      "weight_estimate": 0.8,
+      "basis": "Contrôler la netteté des frappes dans les passages rapides."
+    },
+    "tambourine": {
+      "weight_estimate": 0.8,
+      "basis": "Vérifier séparément les secousses continues et les frappes accentuées."
+    },
+    "fouet": {
+      "weight_estimate": 0.8,
+      "basis": "La crête d’une frappe isolée peut être élevée malgré un niveau moyen faible."
+    },
+    "guitar_classique_soliste": {
+      "weight_estimate": 0.2,
+      "basis": "Contrôler le détail de l’attaque et la présence de la mélodie par rapport aux cordes."
+    },
+    "mandoline": {
+      "weight_estimate": 0.2,
+      "basis": "Vérifier la différence de niveau entre notes pincées et trémolos."
+    },
+    "guitar_archtop_amplifiee": {
+      "weight_estimate": 0.55,
+      "basis": "La prise et l’amplificateur déterminent le niveau. Revoir le gain en fonction du rôle rythmique ou soliste."
+    },
+    "caisse_claire": {
+      "weight_estimate": 0.8,
+      "basis": "Comparer les notes fantômes et les accents pour conserver le contraste rythmique."
+    },
+    "claves": {
+      "weight_estimate": 1.2,
+      "basis": "Contrôler la netteté du motif face aux autres attaques aiguës."
+    },
+    "temple_blocks": {
+      "weight_estimate": 1.0,
+      "basis": "Poids neutre pour l’ensemble des blocs. Équilibrer chaque hauteur à l’écoute."
+    },
+    "toms": {
+      "weight_estimate": 0.9,
+      "basis": "Vérifier le passage d’un fût à l’autre et l’accumulation dans le bas médium."
+    },
+    "congas": {
+      "weight_estimate": 0.8,
+      "basis": "Comparer les sons ouverts, les frappes étouffées et les claqués."
+    },
+    "bongos": {
+      "weight_estimate": 0.8,
+      "basis": "Contrôler l’équilibre entre les deux fûts et la précision des attaques."
+    },
+    "cowbell": {
+      "weight_estimate": 0.8,
+      "basis": "Ajuster la présence de la cloche sur les motifs répétés."
+    },
+    "guiro": {
+      "weight_estimate": 0.8,
+      "basis": "Contrôler les raclements courts et longs dans le mix complet."
+    },
+    "maracas": {
+      "weight_estimate": 0.8,
+      "basis": "Écouter le mouvement continu avec les cymbales et les autres sons riches en aigus."
+    },
+    "jawbone": {
+      "weight_estimate": 0.8,
+      "basis": "Vérifier les transitoires et la durée de la vibration après chaque frappe."
+    },
+    "vibraphone": {
+      "weight_estimate": 0.3,
+      "basis": "Adapter le niveau à la pédale et à la durée des notes tenues."
+    },
+    "timbales_latines": {
+      "weight_estimate": 1.0,
+      "basis": "Valeur neutre réservée aux timbales explicitement qualifiées de latines. Le nom seul désigne les timbales d’orchestre."
+    }
+  },
+  "missing_instruments": {
+    "default_weight": 1.0,
+    "note": "Sans coefficient documenté pour cette nuance, l’équilibre reste inchangé.",
+    "policy": "Choisissez un instrument manuellement si le nom de piste est ambigu."
+  }
+}

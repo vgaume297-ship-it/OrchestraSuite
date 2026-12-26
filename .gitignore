@@ -1,0 +1,50 @@
+# Sessions locales. Les ressources livrées sous suite/*/data restent suivies.
+/data/
+/dist/
+/build/
+/fichiers test/
+/Archives/
+/MAJ/
+/coverage/
+*.local.json
+*.zip
+*.tar.gz
+
+# Secrets et médias de travail
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.secrets.*
+*.log
+*.mid
+*.midi
+*.wav
+*.aif
+*.aiff
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.pdf
+*.rtf
+
+# Environnements et outils
+.venv*/
+venv/
+node_modules/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/

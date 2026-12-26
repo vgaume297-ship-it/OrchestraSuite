@@ -1,0 +1,29 @@
+/* Humanizer : compléments propres à la page (la charte est dans app.css). */
+.hum .hint { font-size: 12.5px; color: var(--ink-2); margin-top: 8px; }
+.hum .char { cursor: pointer; display: flex; flex-direction: column; }
+.hum .char .viz { margin-top: auto; height: 36px; }
+.hum .char span { display: block; margin: 2px 0 10px; }
+.hum .dose { grid-template-columns: 120px minmax(0, 1fr) 170px; }
+.hum .dose input[type=range], .hum .fam input[type=range] { width: 100%; }
+.hum .dose .val { font-size: 12.5px; color: var(--muted); }
+.hum .fam .rng { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 8px; align-items: center; }
+.hum .fam .rng .num { text-align: right; color: var(--ink-2); }
+.hum .fam.off b { color: var(--muted); }
+.hum .fam:last-of-type { border-bottom: 1px solid var(--line); }
+.hum .start-note { display: flex; gap: 8px; align-items: center; margin-top: 12px; padding: 8px 12px; border-radius: 8px; background: var(--accent-soft); font-size: 13px; }
+.hum .player { display: flex; gap: 12px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+.hum .player label { font-size: 12.5px; display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.hum .ks-item { grid-template-columns: 22px 1fr auto; }
+.hum .ks-item label { display: flex; gap: 6px; align-items: center; font-size: 12.5px; white-space: nowrap; cursor: pointer; }
+.hum .phrase-nav { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+.hum .ov-box { border: 1px solid var(--line); border-radius: 6px; padding: 10px; background: var(--surface); }
+.hum .seed-row { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; margin-top: 12px; }
+.hum .seed-row .field { width: 180px; }
+.hum .badge.mod { margin-left: 6px; height: 18px; font-size: 11px; }
+.hum .tracks-panel { margin-top: 12px; }
+.hum .fam-select { height: 28px; padding: 0 6px; font-size: 12.5px; min-width: 124px; }
+@media (max-width: 760px) {
+  .hum .fam .rng { grid-template-columns: minmax(0, 1fr) 44px; }
+  .hum .fam.head { display: none; }
+}
+@media (max-width: 760px) { .hum .dose { grid-template-columns: 1fr; gap: 6px; } }

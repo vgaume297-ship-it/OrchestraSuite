@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "profils": [
+    {
+      "id": "classique_cordes",
+      "nom": "Scène classique",
+      "description": "Disposition orchestrale traditionnelle : cordes aux extrêmes, bois au centre-avant, cuivres au centre-fond. Point de départ à modifier selon votre effectif — rien ici n'est universellement correct.",
+      "tolerance_defaut": 10,
+      "ecart_groupe": 15,
+      "cibles": [
+        { "portee": { "famille": "cordes aigu" }, "position_cible": -35, "tolerance": 8 },
+        { "portee": { "famille": "cordes grave" }, "position_cible": 0, "tolerance": 12 },
+        { "portee": { "instrument": "Flûte" }, "position_cible": -8, "tolerance": 10 },
+        { "portee": { "instrument": "Hautbois" }, "position_cible": -4, "tolerance": 10 },
+        { "portee": { "instrument": "Clarinette" }, "position_cible": 4, "tolerance": 10 },
+        { "portee": { "instrument": "Basson" }, "position_cible": 10, "tolerance": 12 },
+        { "portee": { "instrument": "Cor" }, "position_cible": 18, "tolerance": 15 },
+        { "portee": { "instrument": "Trompette" }, "position_cible": 12, "tolerance": 15 },
+        { "portee": { "instrument": "Trombone" }, "position_cible": 16, "tolerance": 15 },
+        { "portee": { "instrument": "Tuba" }, "position_cible": 20, "tolerance": 15 }
+      ],
+      "groupes": [
+        ["Violins I", "Violins II"],
+        ["Flûtes"],
+        ["Timpani"]
+      ]
+    },
+    {
+      "id": "cinema_elargi",
+      "nom": "Orchestre cinématographique élargi",
+      "description": "Scène élargie : sections de cordes réparties, cuivres ouverts. La largeur stéréo des banques reste non jugée — seuls les panneaux déclarés sont contrôlés.",
+      "tolerance_defaut": 12,
+      "ecart_groupe": 20,
+      "cibles": [
+        { "portee": { "nom": "Violins I" }, "position_cible": -50 },
+        { "portee": { "nom": "Violins II" }, "position_cible": -30 },
+        { "portee": { "nom": "Violas" }, "position_cible": 30 },
+        { "portee": { "nom": "Cellos" }, "position_cible": 50 },
+        { "portee": { "famille": "bois" }, "position_cible": -10, "tolerance": 15 },
+        { "portee": { "famille": "cuivres" }, "position_cible": 15, "tolerance": 15 }
+      ],
+      "groupes": [
+        ["Violins I", "Violins II"],
+        ["Violas", "Cellos"]
+      ]
+    }
+  ]
+}

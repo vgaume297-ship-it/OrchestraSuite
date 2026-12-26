@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "_readme": "Les positions sont données en mètres depuis le chef ou le centre avant de la scène pour un petit ensemble. Les axes x, y et z décrivent la position latérale, la profondeur et la hauteur du praticable. spread_m indique la largeur du pupitre et players son effectif. Les identifiants sont communs aux dispositions et à la table de pondération.",
+  "coordinate_system": {
+    "origin": "conductor",
+    "x_axis": "Gauche (−) et droite (+) du chef face à l’orchestre",
+    "y_axis": "Distance du chef au fond de la scène (+)",
+    "z_axis": "Hauteur du plancher ou du praticable (+)",
+    "unit": "meter"
+  },
+  "ensemble_types": {
+    "symphonic_orchestra": {
+      "label": "Orchestre symphonique",
+      "default_variant": "standard_us",
+      "variants": {
+        "standard_us": {
+          "label": "Disposition américaine (premiers violons à gauche, violoncelles à droite)",
+          "instruments": [
+            {"id": "violin_1", "label": "Violons I", "section": "strings", "x": -3.0, "y": 2.5, "z": 0.0, "spread_m": 3.0, "players": 16},
+            {"id": "violin_2", "label": "Violons II", "section": "strings", "x": -1.1, "y": 3.2, "z": 0.0, "spread_m": 2.6, "players": 14},
+            {"id": "viola", "label": "Altos", "section": "strings", "x": 1.3, "y": 3.0, "z": 0.0, "spread_m": 2.4, "players": 12},
+            {"id": "cello", "label": "Violoncelles", "section": "strings", "x": 3.0, "y": 2.5, "z": 0.0, "spread_m": 2.4, "players": 10},
+            {"id": "double_bass", "label": "Contrebasses", "section": "strings", "x": 4.6, "y": 4.2, "z": 0.0, "spread_m": 2.0, "players": 8},
+            {"id": "harp", "label": "Harpe", "section": "strings", "x": -4.8, "y": 4.8, "z": 0.0, "spread_m": 1.0, "players": 1},
+            {"id": "flute", "label": "Flûtes", "section": "woodwinds", "x": -1.6, "y": 5.5, "z": 0.3, "spread_m": 1.0, "players": 3},
+            {"id": "oboe", "label": "Hautbois", "section": "woodwinds", "x": -0.4, "y": 5.5, "z": 0.3, "spread_m": 1.0, "players": 3},
+            {"id": "clarinet", "label": "Clarinettes", "section": "woodwinds", "x": 0.8, "y": 5.5, "z": 0.3, "spread_m": 1.0, "players": 3},
+            {"id": "bassoon", "label": "Bassons", "section": "woodwinds", "x": 2.0, "y": 5.5, "z": 0.3, "spread_m": 1.0, "players": 3},
+            {"id": "horn", "label": "Cors", "section": "brass", "x": -1.8, "y": 7.5, "z": 0.6, "spread_m": 2.0, "players": 4},
+            {"id": "trumpet", "label": "Trompettes", "section": "brass", "x": 0.3, "y": 8.0, "z": 0.9, "spread_m": 1.4, "players": 3},
+            {"id": "trombone", "label": "Trombones", "section": "brass", "x": 1.8, "y": 8.0, "z": 0.9, "spread_m": 1.4, "players": 3},
+            {"id": "tuba", "label": "Tuba", "section": "brass", "x": 3.2, "y": 8.0, "z": 0.9, "spread_m": 0.8, "players": 1},
+            {"id": "timpani", "label": "Timbales", "section": "percussion", "x": -1.0, "y": 10.0, "z": 1.0, "spread_m": 1.6, "players": 1},
+            {"id": "percussion", "label": "Percussions", "section": "percussion", "x": 2.5, "y": 10.5, "z": 1.0, "spread_m": 3.0, "players": 3}
+          ]
+        }
+      }
+    },
+    "big_band": {
+      "label": "Big band",
+      "default_variant": "standard",
+      "variants": {
+        "standard": {
+          "label": "Big band (saxophones devant, cuivres sur praticables, rythmique à gauche)",
+          "instruments": [
+            {"id": "sax_alto_1", "label": "Sax alto 1", "section": "saxophones", "x": 0.0, "y": 2.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "sax_alto_2", "label": "Sax alto 2", "section": "saxophones", "x": -1.2, "y": 2.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "sax_tenor_1", "label": "Sax ténor 1", "section": "saxophones", "x": -2.4, "y": 2.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "sax_tenor_2", "label": "Sax ténor 2", "section": "saxophones", "x": 1.2, "y": 2.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "sax_baritone", "label": "Sax baryton", "section": "saxophones", "x": 2.4, "y": 2.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "trombone_1", "label": "Trombone 1", "section": "trombones", "x": -1.2, "y": 4.0, "z": 0.2, "spread_m": 0.8, "players": 1},
+            {"id": "trombone_2", "label": "Trombone 2", "section": "trombones", "x": -2.4, "y": 4.0, "z": 0.2, "spread_m": 0.8, "players": 1},
+            {"id": "trombone_3", "label": "Trombone 3", "section": "trombones", "x": 0.0, "y": 4.0, "z": 0.2, "spread_m": 0.8, "players": 1},
+            {"id": "bass_trombone", "label": "Trombone basse", "section": "trombones", "x": 1.2, "y": 4.0, "z": 0.2, "spread_m": 0.8, "players": 1},
+            {"id": "trumpet_1", "label": "Trompette 1", "section": "trumpets", "x": -1.2, "y": 6.0, "z": 0.4, "spread_m": 0.8, "players": 1},
+            {"id": "trumpet_2", "label": "Trompette 2", "section": "trumpets", "x": -2.4, "y": 6.0, "z": 0.4, "spread_m": 0.8, "players": 1},
+            {"id": "trumpet_3", "label": "Trompette 3", "section": "trumpets", "x": 0.0, "y": 6.0, "z": 0.4, "spread_m": 0.8, "players": 1},
+            {"id": "trumpet_4", "label": "Trompette 4", "section": "trumpets", "x": 1.2, "y": 6.0, "z": 0.4, "spread_m": 0.8, "players": 1},
+            {"id": "piano", "label": "Piano", "section": "rhythm", "x": -4.2, "y": 2.0, "z": 0.0, "spread_m": 1.4, "players": 1},
+            {"id": "guitar", "label": "Guitare", "section": "rhythm", "x": -5.4, "y": 3.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "double_bass", "label": "Contrebasse", "section": "rhythm", "x": -4.2, "y": 4.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "drums", "label": "Batterie", "section": "rhythm", "x": -3.4, "y": 6.0, "z": 0.4, "spread_m": 1.6, "players": 1}
+          ]
+        }
+      }
+    },
+    "chamber_orchestra": {
+      "label": "Orchestre de chambre",
+      "default_variant": "standard",
+      "variants": {
+        "standard": {
+          "label": "Orchestre de chambre classique (effectif réduit, cordes 6/5/4/3/2)",
+          "instruments": [
+            {"id": "violin_1", "label": "Violons I", "section": "strings", "x": -2.2, "y": 2.0, "z": 0.0, "spread_m": 2.0, "players": 6},
+            {"id": "violin_2", "label": "Violons II", "section": "strings", "x": -0.8, "y": 2.6, "z": 0.0, "spread_m": 1.8, "players": 5},
+            {"id": "viola", "label": "Altos", "section": "strings", "x": 1.0, "y": 2.4, "z": 0.0, "spread_m": 1.6, "players": 4},
+            {"id": "cello", "label": "Violoncelles", "section": "strings", "x": 2.2, "y": 2.0, "z": 0.0, "spread_m": 1.4, "players": 3},
+            {"id": "double_bass", "label": "Contrebasses", "section": "strings", "x": 3.4, "y": 3.4, "z": 0.0, "spread_m": 1.0, "players": 2},
+            {"id": "flute", "label": "Flûtes", "section": "woodwinds", "x": -1.0, "y": 4.2, "z": 0.2, "spread_m": 0.6, "players": 2},
+            {"id": "oboe", "label": "Hautbois", "section": "woodwinds", "x": 0.0, "y": 4.2, "z": 0.2, "spread_m": 0.6, "players": 2},
+            {"id": "clarinet", "label": "Clarinettes", "section": "woodwinds", "x": 1.0, "y": 4.2, "z": 0.2, "spread_m": 0.6, "players": 2},
+            {"id": "bassoon", "label": "Bassons", "section": "woodwinds", "x": 2.0, "y": 4.2, "z": 0.2, "spread_m": 0.6, "players": 2},
+            {"id": "horn", "label": "Cors", "section": "brass", "x": -1.6, "y": 5.4, "z": 0.4, "spread_m": 1.0, "players": 2},
+            {"id": "trumpet", "label": "Trompettes", "section": "brass", "x": 0.8, "y": 5.8, "z": 0.6, "spread_m": 0.8, "players": 2},
+            {"id": "timpani", "label": "Timbales", "section": "percussion", "x": -0.4, "y": 7.0, "z": 0.8, "spread_m": 1.0, "players": 1}
+          ]
+        }
+      }
+    },
+    "string_orchestra": {
+      "label": "Orchestre à cordes",
+      "default_variant": "standard_us",
+      "variants": {
+        "standard_us": {
+          "label": "Orchestre à cordes (V1 à gauche, violoncelles à droite, contrebasses derrière)",
+          "instruments": [
+            {"id": "violin_1", "label": "Violons I", "section": "strings", "x": -3.0, "y": 2.5, "z": 0.0, "spread_m": 3.0, "players": 12},
+            {"id": "violin_2", "label": "Violons II", "section": "strings", "x": -1.1, "y": 3.2, "z": 0.0, "spread_m": 2.6, "players": 10},
+            {"id": "viola", "label": "Altos", "section": "strings", "x": 1.3, "y": 3.0, "z": 0.0, "spread_m": 2.4, "players": 8},
+            {"id": "cello", "label": "Violoncelles", "section": "strings", "x": 3.0, "y": 2.5, "z": 0.0, "spread_m": 2.4, "players": 6},
+            {"id": "double_bass", "label": "Contrebasses", "section": "strings", "x": 4.4, "y": 4.0, "z": 0.0, "spread_m": 1.6, "players": 4}
+          ]
+        }
+      }
+    },
+    "wind_band": {
+      "label": "Orchestre d'harmonie / orchestre à vents",
+      "default_variant": "standard",
+      "variants": {
+        "standard": {
+          "label": "Harmonie classique (bois devant, cuivres derrière, percussions au fond)",
+          "instruments": [
+            {"id": "piccolo", "label": "Piccolo", "section": "woodwinds", "x": -1.4, "y": 2.0, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "flute", "label": "Flûtes", "section": "woodwinds", "x": -2.8, "y": 2.2, "z": 0.0, "spread_m": 1.8, "players": 4},
+            {"id": "oboe", "label": "Hautbois", "section": "woodwinds", "x": -1.2, "y": 2.8, "z": 0.0, "spread_m": 0.8, "players": 2},
+            {"id": "bassoon", "label": "Bassons", "section": "woodwinds", "x": -0.2, "y": 3.4, "z": 0.0, "spread_m": 0.8, "players": 2},
+            {"id": "clarinet", "label": "Clarinettes", "section": "woodwinds", "x": 1.4, "y": 2.6, "z": 0.0, "spread_m": 3.0, "players": 12},
+            {"id": "bass_clarinet", "label": "Clarinette basse", "section": "woodwinds", "x": 3.6, "y": 3.2, "z": 0.0, "spread_m": 0.8, "players": 2},
+            {"id": "sax_alto", "label": "Saxophones alto", "section": "saxophones", "x": -2.2, "y": 4.4, "z": 0.3, "spread_m": 1.2, "players": 2},
+            {"id": "sax_tenor", "label": "Saxophone ténor", "section": "saxophones", "x": -0.8, "y": 4.4, "z": 0.3, "spread_m": 0.6, "players": 1},
+            {"id": "sax_baritone", "label": "Saxophone baryton", "section": "saxophones", "x": 0.4, "y": 4.4, "z": 0.3, "spread_m": 0.6, "players": 1},
+            {"id": "horn", "label": "Cors", "section": "brass", "x": -3.0, "y": 5.6, "z": 0.6, "spread_m": 1.6, "players": 4},
+            {"id": "trumpet", "label": "Trompettes", "section": "brass", "x": 0.0, "y": 6.2, "z": 0.8, "spread_m": 2.4, "players": 6},
+            {"id": "trombone", "label": "Trombones", "section": "brass", "x": 2.6, "y": 5.6, "z": 0.6, "spread_m": 1.8, "players": 4},
+            {"id": "euphonium", "label": "Euphoniums", "section": "brass", "x": 4.0, "y": 4.6, "z": 0.3, "spread_m": 0.8, "players": 2},
+            {"id": "tuba", "label": "Tubas", "section": "brass", "x": 4.6, "y": 6.0, "z": 0.6, "spread_m": 0.8, "players": 2},
+            {"id": "timpani", "label": "Timbales", "section": "percussion", "x": -2.0, "y": 8.2, "z": 1.0, "spread_m": 1.4, "players": 1},
+            {"id": "percussion", "label": "Percussions", "section": "percussion", "x": 1.5, "y": 8.5, "z": 1.0, "spread_m": 3.5, "players": 4}
+          ]
+        }
+      }
+    },
+    "contemporary_ensemble": {
+      "label": "Ensemble orchestral contemporain",
+      "default_variant": "standard",
+      "variants": {
+        "standard": {
+          "label": "Ensemble contemporain à effectif mixte (une à deux personnes par partie, arc autour du chef)",
+          "instruments": [
+            {"id": "violin_1", "label": "Violon I", "section": "strings", "x": -2.8, "y": 2.0, "z": 0.0, "spread_m": 1.0, "players": 2},
+            {"id": "violin_2", "label": "Violon II", "section": "strings", "x": -1.4, "y": 2.5, "z": 0.0, "spread_m": 1.0, "players": 2},
+            {"id": "viola", "label": "Alto", "section": "strings", "x": 0.0, "y": 2.7, "z": 0.0, "spread_m": 1.0, "players": 2},
+            {"id": "cello", "label": "Violoncelle", "section": "strings", "x": 1.4, "y": 2.5, "z": 0.0, "spread_m": 1.0, "players": 2},
+            {"id": "double_bass", "label": "Contrebasse", "section": "strings", "x": 2.8, "y": 2.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "flute", "label": "Flûte", "section": "woodwinds", "x": -3.4, "y": 3.8, "z": 0.2, "spread_m": 0.6, "players": 1},
+            {"id": "oboe", "label": "Hautbois", "section": "woodwinds", "x": -2.0, "y": 4.2, "z": 0.2, "spread_m": 0.6, "players": 1},
+            {"id": "clarinet", "label": "Clarinette", "section": "woodwinds", "x": -0.6, "y": 4.4, "z": 0.2, "spread_m": 0.6, "players": 1},
+            {"id": "bassoon", "label": "Basson", "section": "woodwinds", "x": 0.8, "y": 4.4, "z": 0.2, "spread_m": 0.6, "players": 1},
+            {"id": "horn", "label": "Cor", "section": "brass", "x": 2.2, "y": 4.2, "z": 0.4, "spread_m": 0.6, "players": 1},
+            {"id": "trumpet", "label": "Trompette", "section": "brass", "x": 3.4, "y": 3.8, "z": 0.6, "spread_m": 0.6, "players": 1},
+            {"id": "trombone", "label": "Trombone", "section": "brass", "x": 4.2, "y": 5.0, "z": 0.6, "spread_m": 0.6, "players": 1},
+            {"id": "piano", "label": "Piano", "section": "keyboards", "x": -4.4, "y": 5.6, "z": 0.0, "spread_m": 1.4, "players": 1},
+            {"id": "harp", "label": "Harpe", "section": "strings", "x": 4.6, "y": 6.2, "z": 0.0, "spread_m": 1.0, "players": 1},
+            {"id": "percussion", "label": "Percussions", "section": "percussion", "x": 0.0, "y": 7.4, "z": 0.6, "spread_m": 4.0, "players": 2}
+          ]
+        }
+      }
+    },
+    "jazz_combo": {
+      "label": "Jazz combo / petite formation",
+      "default_variant": "quartet",
+      "variants": {
+        "trio": {
+          "label": "Trio piano / contrebasse / batterie",
+          "instruments": [
+            {"id": "piano", "label": "Piano", "section": "rhythm", "x": -1.6, "y": 1.6, "z": 0.0, "spread_m": 1.4, "players": 1},
+            {"id": "double_bass", "label": "Contrebasse", "section": "rhythm", "x": 1.6, "y": 1.6, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "drums", "label": "Batterie", "section": "rhythm", "x": 0.0, "y": 3.4, "z": 0.3, "spread_m": 1.6, "players": 1}
+          ]
+        },
+        "quartet": {
+          "label": "Quartet avec saxophone ténor et section rythmique",
+          "instruments": [
+            {"id": "sax_tenor", "label": "Sax ténor", "section": "horns", "x": 0.0, "y": 1.2, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "piano", "label": "Piano", "section": "rhythm", "x": -2.0, "y": 2.2, "z": 0.0, "spread_m": 1.4, "players": 1},
+            {"id": "double_bass", "label": "Contrebasse", "section": "rhythm", "x": 2.0, "y": 2.2, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "drums", "label": "Batterie", "section": "rhythm", "x": 0.0, "y": 3.8, "z": 0.3, "spread_m": 1.6, "players": 1}
+          ]
+        },
+        "quintet": {
+          "label": "Quintet avec trompette, saxophone ténor et section rythmique",
+          "instruments": [
+            {"id": "sax_tenor", "label": "Sax ténor", "section": "horns", "x": -0.9, "y": 1.2, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "trumpet", "label": "Trompette", "section": "horns", "x": 0.9, "y": 1.2, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "piano", "label": "Piano", "section": "rhythm", "x": -2.2, "y": 2.4, "z": 0.0, "spread_m": 1.4, "players": 1},
+            {"id": "double_bass", "label": "Contrebasse", "section": "rhythm", "x": 2.2, "y": 2.4, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "drums", "label": "Batterie", "section": "rhythm", "x": 0.0, "y": 4.0, "z": 0.3, "spread_m": 1.6, "players": 1}
+          ]
+        }
+      }
+    },
+    "small_chamber_ensemble": {
+      "label": "Quatuor à cordes / quintette à vents / quintette de cuivres",
+      "default_variant": "string_quartet",
+      "variants": {
+        "string_quartet": {
+          "label": "Quatuor à cordes (V1, V2, alto, violoncelle en arc)",
+          "instruments": [
+            {"id": "violin_1", "label": "Violon I", "section": "strings", "x": -1.8, "y": 1.6, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "violin_2", "label": "Violon II", "section": "strings", "x": -0.6, "y": 2.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "viola", "label": "Alto", "section": "strings", "x": 0.6, "y": 2.0, "z": 0.0, "spread_m": 0.8, "players": 1},
+            {"id": "cello", "label": "Violoncelle", "section": "strings", "x": 1.8, "y": 1.6, "z": 0.0, "spread_m": 0.8, "players": 1}
+          ]
+        },
+        "wind_quintet": {
+          "label": "Quintette à vents (cor derrière au centre)",
+          "instruments": [
+            {"id": "flute", "label": "Flûte", "section": "woodwinds", "x": -1.8, "y": 1.4, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "oboe", "label": "Hautbois", "section": "woodwinds", "x": -0.7, "y": 1.9, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "clarinet", "label": "Clarinette", "section": "woodwinds", "x": 0.7, "y": 1.9, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "bassoon", "label": "Basson", "section": "woodwinds", "x": 1.8, "y": 1.4, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "horn", "label": "Cor", "section": "brass", "x": 0.0, "y": 2.6, "z": 0.0, "spread_m": 0.6, "players": 1}
+          ]
+        },
+        "brass_quintet": {
+          "label": "Quintette de cuivres (trompettes à gauche, tuba à droite)",
+          "instruments": [
+            {"id": "trumpet_1", "label": "Trompette 1", "section": "brass", "x": -1.8, "y": 1.4, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "trumpet_2", "label": "Trompette 2", "section": "brass", "x": -0.8, "y": 1.9, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "horn", "label": "Cor", "section": "brass", "x": 0.2, "y": 2.2, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "trombone", "label": "Trombone", "section": "brass", "x": 1.2, "y": 1.9, "z": 0.0, "spread_m": 0.6, "players": 1},
+            {"id": "tuba", "label": "Tuba", "section": "brass", "x": 2.2, "y": 1.4, "z": 0.0, "spread_m": 0.8, "players": 1}
+          ]
+        }
+      }
+    },
+    "orchestra_with_choir": {
+      "label": "Orchestre avec chœur",
+      "default_variant": "standard",
+      "variants": {
+        "standard": {
+          "label": "Orchestre symphonique avec chœur sur gradins en fond de scène",
+          "instruments": [
+            {"id": "violin_1", "label": "Violons I", "section": "strings", "x": -3.0, "y": 2.5, "z": 0.0, "spread_m": 3.0, "players": 16},
+            {"id": "violin_2", "label": "Violons II", "section": "strings", "x": -1.1, "y": 3.2, "z": 0.0, "spread_m": 2.6, "players": 14},
+            {"id": "viola", "label": "Altos", "section": "strings", "x": 1.3, "y": 3.0, "z": 0.0, "spread_m": 2.4, "players": 12},
+            {"id": "cello", "label": "Violoncelles", "section": "strings", "x": 3.0, "y": 2.5, "z": 0.0, "spread_m": 2.4, "players": 10},
+            {"id": "double_bass", "label": "Contrebasses", "section": "strings", "x": 4.6, "y": 4.2, "z": 0.0, "spread_m": 2.0, "players": 8},
+            {"id": "harp", "label": "Harpe", "section": "strings", "x": -4.8, "y": 4.8, "z": 0.0, "spread_m": 1.0, "players": 1},
+            {"id": "flute", "label": "Flûtes", "section": "woodwinds", "x": -1.6, "y": 5.5, "z": 0.3, "spread_m": 1.0, "players": 3},
+            {"id": "oboe", "label": "Hautbois", "section": "woodwinds", "x": -0.4, "y": 5.5, "z": 0.3, "spread_m": 1.0, "players": 3},
+            {"id": "clarinet", "label": "Clarinettes", "section": "woodwinds", "x": 0.8, "y": 5.5, "z": 0.3, "spread_m": 1.0, "players": 3},
+            {"id": "bassoon", "label": "Bassons", "section": "woodwinds", "x": 2.0, "y": 5.5, "z": 0.3, "spread_m": 1.0, "players": 3},
+            {"id": "horn", "label": "Cors", "section": "brass", "x": -1.8, "y": 7.5, "z": 0.6, "spread_m": 2.0, "players": 4},
+            {"id": "trumpet", "label": "Trompettes", "section": "brass", "x": 0.3, "y": 8.0, "z": 0.9, "spread_m": 1.4, "players": 3},
+            {"id": "trombone", "label": "Trombones", "section": "brass", "x": 1.8, "y": 8.0, "z": 0.9, "spread_m": 1.4, "players": 3},
+            {"id": "tuba", "label": "Tuba", "section": "brass", "x": 3.2, "y": 8.0, "z": 0.9, "spread_m": 0.8, "players": 1},
+            {"id": "timpani", "label": "Timbales", "section": "percussion", "x": -1.0, "y": 10.0, "z": 1.0, "spread_m": 1.6, "players": 1},
+            {"id": "percussion", "label": "Percussions", "section": "percussion", "x": 2.5, "y": 10.5, "z": 1.0, "spread_m": 3.0, "players": 3},
+            {"id": "choir_soprano", "label": "Chœur · sopranos", "section": "choir", "x": -2.8, "y": 12.5, "z": 2.0, "spread_m": 2.6, "players": 16},
+            {"id": "choir_alto", "label": "Chœur · altos", "section": "choir", "x": -0.9, "y": 12.5, "z": 2.0, "spread_m": 2.6, "players": 16},
+            {"id": "choir_tenor", "label": "Chœur · ténors", "section": "choir", "x": 0.9, "y": 12.5, "z": 2.0, "spread_m": 2.6, "players": 14},
+            {"id": "choir_bass", "label": "Chœur · basses", "section": "choir", "x": 2.8, "y": 12.5, "z": 2.0, "spread_m": 2.6, "players": 14}
+          ]
+        }
+      }
+    },
+    "studio_film_scoring": {
+      "label": "Studio et musique de film",
+      "default_variant": "hollywood",
+      "variants": {
+        "hollywood": {
+          "label": "Disposition de studio type Hollywood (cordes en arc large, bois au centre, cuivres au fond)",
+          "instruments": [
+            {"id": "violin_1", "label": "Violons I", "section": "strings", "x": -3.4, "y": 2.0, "z": 0.0, "spread_m": 3.4, "players": 12},
+            {"id": "violin_2", "label": "Violons II", "section": "strings", "x": -1.4, "y": 2.8, "z": 0.0, "spread_m": 2.6, "players": 10},
+            {"id": "viola", "label": "Altos", "section": "strings", "x": 1.2, "y": 2.8, "z": 0.0, "spread_m": 2.2, "players": 8},
+            {"id": "cello", "label": "Violoncelles", "section": "strings", "x": 3.2, "y": 2.0, "z": 0.0, "spread_m": 2.2, "players": 6},
+            {"id": "double_bass", "label": "Contrebasses", "section": "strings", "x": 4.6, "y": 3.6, "z": 0.0, "spread_m": 1.6, "players": 4},
+            {"id": "harp", "label": "Harpe", "section": "strings", "x": -4.8, "y": 4.4, "z": 0.0, "spread_m": 1.0, "players": 1},
+            {"id": "flute", "label": "Flûtes", "section": "woodwinds", "x": -1.2, "y": 5.2, "z": 0.2, "spread_m": 1.0, "players": 3},
+            {"id": "oboe", "label": "Hautbois", "section": "woodwinds", "x": -0.2, "y": 5.2, "z": 0.2, "spread_m": 1.0, "players": 2},
+            {"id": "clarinet", "label": "Clarinettes", "section": "woodwinds", "x": 0.8, "y": 5.2, "z": 0.2, "spread_m": 1.0, "players": 2},
+            {"id": "bassoon", "label": "Bassons", "section": "woodwinds", "x": 1.8, "y": 5.2, "z": 0.2, "spread_m": 1.0, "players": 2},
+            {"id": "horn", "label": "Cors", "section": "brass", "x": -2.8, "y": 6.8, "z": 0.4, "spread_m": 2.0, "players": 6},
+            {"id": "trumpet", "label": "Trompettes", "section": "brass", "x": 0.0, "y": 7.4, "z": 0.6, "spread_m": 1.6, "players": 4},
+            {"id": "trombone", "label": "Trombones", "section": "brass", "x": 1.8, "y": 7.4, "z": 0.6, "spread_m": 1.6, "players": 4},
+            {"id": "tuba", "label": "Tuba", "section": "brass", "x": 3.2, "y": 7.4, "z": 0.6, "spread_m": 0.8, "players": 1},
+            {"id": "timpani", "label": "Timbales", "section": "percussion", "x": -1.0, "y": 9.0, "z": 0.8, "spread_m": 1.4, "players": 1},
+            {"id": "percussion", "label": "Percussions", "section": "percussion", "x": 2.6, "y": 9.4, "z": 0.8, "spread_m": 3.0, "players": 3}
+          ]
+        }
+      }
+    }
+  }
+}

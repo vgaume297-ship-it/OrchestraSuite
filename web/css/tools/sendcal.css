@@ -1,0 +1,51 @@
+/* Réverbération (SendCal) : compléments de la charte (.room, .sendrow sont dans app.css). */
+
+/* La salle : graduations et points cliquables */
+.room .tick { position: absolute; left: 0; right: 0; height: 1px; background: var(--line); }
+.room .tick span { position: absolute; right: 8px; top: -8px; font-size: 10px; color: var(--muted); font-family: var(--mono); background: var(--surface-2); padding: 0 3px; }
+.room .tlabel { z-index: 1; background: var(--surface-2); padding: 0 4px; border-radius: 4px; }
+.room .yax { z-index: 1; }
+.room .pt { border: 0; background: none; padding: 2px 4px; color: var(--ink-2); cursor: pointer; z-index: 2; border-radius: 6px; }
+.room .pt:hover, .room .pt:focus-visible { color: var(--ink); background: var(--surface); }
+.room .pt span { display: block; max-width: 110px; overflow: hidden; text-overflow: ellipsis; }
+.room .pt.anchor span { color: var(--accent); font-weight: 600; }
+.room .pt.alert span { color: var(--warn); font-weight: 600; }
+.room .pt { transform: translate(-50%, -9px); } /* le centre du point (et non de l'étiquette) est à la hauteur indiquée */
+.room .pt.up { display: flex; flex-direction: column-reverse; transform: translate(-50%, calc(-100% + 9px)); } /* étiquette au-dessus (alternance) */
+.room .pt.up i { margin: 4px auto 0; }
+.room-empty { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 13px; padding: 24px; text-align: center; }
+.room-hint { font-size: 12px; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+.room-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--ink-2); margin-top: 8px; }
+.room-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; background: var(--ink-2); }
+.room-legend i.anchor { background: var(--accent); } .room-legend i.alert { background: var(--warn); }
+.room-legend i.band { border-radius: 2px; background: var(--ok-soft); border: 1px solid var(--ok); }
+
+/* Envois à régler */
+.sendlist .sendrow { border-top: 1px solid var(--line); }
+.sendlist > .sendrow:first-child { border-top: 0; }
+.sendrow .nm { display: flex; align-items: center; gap: 6px; min-width: 0; font-weight: 600; }
+.sendrow .nm span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sendrow .cur { display: flex; align-items: center; gap: 4px; }
+.s1-input { width: 76px !important; flex: none; }
+.s1-input.manual { border-color: var(--accent); }
+.sendrow .reco small { display: block; font-size: 11.5px; color: var(--muted); font-family: var(--font); font-weight: 400; }
+.sendrow .reco s { color: var(--muted); font-weight: 400; font-size: 13px; }
+.sendrow .arrow { color: var(--muted); }
+.sendrow.alert .big { color: var(--warn); }
+.star { border: 0; background: none; padding: 2px; border-radius: 6px; color: var(--line-2); display: grid; place-items: center; flex: none; }
+.star:hover { color: var(--accent); }
+.star.on { color: var(--accent); }
+.star .ico { width: 18px; height: 18px; }
+.senddetail { padding: 14px 16px 16px; margin: 0 0 10px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; }
+.senddetail .chart text { font-size: 10.5px; }
+.sendhead { display: grid; grid-template-columns: 170px 110px 24px 120px 1fr auto; gap: 12px; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+
+/* Cible */
+.target-row { display: flex; align-items: center; gap: 8px; }
+.target-row input[type="range"] { flex: 1; min-width: 0; }
+.target-row .input { width: 84px; flex: none; }
+.target-follow { display: flex; gap: 12px; align-items: flex-start; }
+.target-follow b { font-size: 13px; } .target-follow p { font-size: 12.5px; color: var(--ink-2); margin-top: 2px; }
+.target-sum { font-size: 12.5px; color: var(--ink-2); line-height: 1.5; }
+
+@media (max-width: 900px) { .sendhead { display: none; } .room .pt span { max-width: 70px; } }

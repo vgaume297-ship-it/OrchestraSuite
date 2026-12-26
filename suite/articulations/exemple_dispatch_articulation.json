@@ -1,0 +1,99 @@
+{
+  "instruments": {
+    "Alto saxophones Long": {
+      "legato_gap_threshold_ms": 80,
+      "staccato_threshold_ms": 400,
+      "staccatissimo_threshold_ms": 200,
+      "tremolo_min_repeats": 3,
+      "pizzicato_min_interval_semitones": 7,
+      "pizzicato_max_duration_ms": 300,
+      "marcato_min_velocity": 88,
+      "marcato_min_gap_after_ms": 300,
+      "spiccato_max_duration_ms": 250,
+      "spiccato_min_velocity": 70,
+      "articulation_names": {
+        "legato": "Alto saxophones Legato",
+        "staccatissimo": "Alto saxophones Staccatissimo",
+        "staccato": "Alto saxophones Staccato",
+        "spiccato": "Alto saxophones Spiccato",
+        "marcato": "Alto saxophones Marcato",
+        "tremolo": "Alto saxophones Tremolo",
+        "pizzicato": "Alto saxophones Pizzicato",
+        "long": "Alto saxophones Long"
+      }
+    },
+    "Clarinet Long": {
+      "legato_gap_threshold_ms": 60,
+      "staccato_threshold_ms": 300,
+      "articulation_names": {
+        "legato": "Clarinet Legato",
+        "staccato": "Clarinet Staccato",
+        "long": "Clarinet Long"
+      }
+    },
+    "Baryton saxophone Long": {
+      "legato_gap_threshold_ms": 60,
+      "staccato_threshold_ms": 300,
+      "articulation_names": {
+        "legato": "Baryton saxophone Legato",
+        "staccato": "Baryton saxophone Staccato",
+        "long": "Baryton saxophone Long"
+      }
+    },
+    "Tenor saxophone Long": {
+      "legato_gap_threshold_ms": 60,
+      "staccato_threshold_ms": 300,
+      "articulation_names": {
+        "legato": "Tenor saxophone Legato",
+        "staccato": "Tenor saxophone Staccato",
+        "long": "Tenor saxophone Long"
+      }
+    },
+    "Horns Long": {
+      "legato_gap_threshold_ms": 60,
+      "staccato_threshold_ms": 300,
+      "staccatissimo_threshold_ms": 150,
+      "articulation_names": {
+        "legato": "Horns Legato",
+        "staccatissimo": "Horns Staccatissimo",
+        "staccato": "Horns Staccato",
+        "long": "Horns Long"
+      }
+    },
+    "Trumpets Long": {
+      "legato_gap_threshold_ms": 60,
+      "staccato_threshold_ms": 300,
+      "articulation_names": {
+        "legato": "Trumpets Legato",
+        "staccato": "Trumpets Staccato",
+        "long": "Trumpets Long"
+      }
+    },
+    "Trombones Long": {
+      "legato_gap_threshold_ms": 60,
+      "staccato_threshold_ms": 300,
+      "articulation_names": {
+        "legato": "Trombones Legato",
+        "staccato": "Trombones Staccato",
+        "long": "Trombones Long"
+      }
+    },
+    "Violins Long": {
+      "legato_gap_threshold_ms": 60,
+      "staccato_threshold_ms": 300,
+      "tremolo_min_repeats": 4,
+      "pizzicato_min_interval_semitones": 7,
+      "pizzicato_max_duration_ms": 200,
+      "spiccato_max_duration_ms": 180,
+      "spiccato_min_velocity": 60,
+      "articulation_names": {
+        "legato": "Violins Legato",
+        "staccato": "Violins Spiccato",
+        "spiccato": "Violins Spiccato",
+        "tremolo": "Violins Tremolo",
+        "pizzicato": "Violins Pizzicato",
+        "long": "Violins Long"
+      }
+    }
+  }
+}

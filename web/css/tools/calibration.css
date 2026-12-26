@@ -1,0 +1,61 @@
+/* Niveaux (calibration) : compléments propres à la page, jetons de la charte uniquement. */
+
+/* Graphique de niveaux : nom | piste LUFS | gain | actions */
+.cal-levels .lv, .cal-levels .lv-scale { grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 84px 90px; }
+.cal-levels .lv-scale { padding-bottom: 6px; align-items: end; }
+.cal-levels .lv-scale .gl { text-align: right; }
+.cal-ticks { position: relative; height: 16px; }
+.cal-ticks span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cal-ticks span:first-child { transform: none; }
+.cal-ticks span:last-child { transform: translateX(-100%); }
+.cal-ticks i { position: absolute; top: 15px; height: 4px; width: 1px; background: var(--line-2); }
+.cal-levels .lv .lname { min-width: 0; }
+.cal-levels .lv .lname b { font-weight: 560; overflow-wrap: anywhere; }
+.cal-levels .lv .flags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.cal-levels .lv .flags .badge { height: 18px; font-size: 11px; padding: 0 6px; }
+.cal-levels .lv .lmeta { font-size: 11.5px; color: var(--muted); }
+.cal-levels .lv.muted .track, .cal-levels .lv.muted .gain, .cal-levels .lv.muted .lname { opacity: .45; }
+.cal-levels .lv.playing .lname b { color: var(--accent); }
+.cal-levels .lv .before.pending { opacity: .35; border-style: dashed; }
+.cal-levels .lv .gain { font-size: 13px; white-space: nowrap; }
+.cal-levels .lv .gain.none { color: var(--muted); font-weight: 400; }
+.cal-levels .grid-line { position: absolute; top: 4px; bottom: 4px; width: 1px; background: var(--line); }
+.cal-act { display: flex; gap: 2px; justify-content: flex-end; }
+.cal-act .btn { width: 28px; padding: 0; }
+.cal-act .btn .ico { width: 14px; height: 14px; }
+.cal-act .btn.on { color: var(--warn); background: var(--warn-soft); }
+.cal-act .btn.mute { font-weight: 700; font-size: 12px; }
+.cal-legend i.l-before { background: var(--surface); border: 2px solid var(--muted); border-radius: 50%; }
+.cal-legend i.l-after { background: var(--accent); border-radius: 50%; }
+.cal-legend i.l-target { background: var(--err); width: 3px; }
+
+/* Réglages */
+.cal-toggle { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: start; }
+.cal-toggle b { font-size: 13px; }
+.cal-toggle p { font-size: 12.5px; color: var(--ink-2); margin-top: 2px; }
+.cal-sub { margin-top: 12px; }
+.cal-hint { font-size: 12.5px; color: var(--ink-2); margin-top: 8px; }
+.cal-label { font-size: 13px; font-weight: 600; display: block; margin-bottom: 6px; }
+.cal-seg-wrap .seg { flex-wrap: wrap; }
+
+/* Lecteur */
+.cal-player { display: flex; gap: 10px; align-items: center; }
+.cal-now { font-size: 12.5px; color: var(--ink-2); margin-top: 10px; overflow-wrap: anywhere; }
+.cal-pos { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+.cal-pos input[type="range"] { flex: 1; min-width: 0; }
+.cal-pos .t { font-family: var(--mono); font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+.cal-tutti { display: grid; grid-template-columns: 1fr auto; gap: 6px; margin-top: 12px; }
+
+/* À saisir dans Logic */
+.cal-logic .logic-table td:first-child { padding-right: 10px; overflow-wrap: anywhere; }
+.cal-logic .logic-table .v small { font-size: 11.5px; color: var(--muted); font-weight: 400; margin-left: 3px; }
+
+/* Réglages fins */
+.cal-adv-foot { display: flex; justify-content: flex-end; margin-top: 14px; }
+
+@media (max-width: 900px) {
+  .cal-levels .lv { grid-template-columns: minmax(0, 1fr) auto auto; gap: 6px 12px; }
+  .cal-levels .lv .track { grid-column: 1 / -1; grid-row: 2; }
+  .cal-levels .lv-scale { grid-template-columns: 1fr; }
+  .cal-levels .lv-scale > :not(.cal-ticks) { display: none; }
+}

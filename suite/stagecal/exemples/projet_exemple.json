@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "nom": "Projet de démonstration",
+  "disposition": {"type": "symphonic_orchestra", "variante": "standard_us", "tolerance": 10},
+  "pistes": [
+    { "id": "p1", "nom": "Violins I",   "instrument": "violin_1",    "famille": "strings",    "pan": "L38", "largeur": 60 },
+    { "id": "p2", "nom": "Violins II",  "instrument": "violin_2",    "famille": "strings",    "pan": "L20", "largeur": 60 },
+    { "id": "p3", "nom": "Violas",      "instrument": "viola",       "famille": "strings",    "pan": 25,    "largeur": 55 },
+    { "id": "p4", "nom": "Cellos",      "instrument": "cello",       "famille": "strings",    "pan": 48,    "largeur": 55 },
+    { "id": "p5", "nom": "Flûtes",      "instrument": "flute",       "famille": "woodwinds",  "pan": "L6" },
+    { "id": "p6", "nom": "Clarinettes", "instrument": "clarinet",    "famille": "woodwinds",  "pan": 8 },
+    { "id": "p7", "nom": "Cors",        "instrument": "horn",        "famille": "brass",      "pan": "R20" },
+    { "id": "p8", "nom": "Trompettes", "instrument": "trumpet",     "famille": "brass",      "pan": 10 },
+    { "id": "p9", "nom": "Timpani",     "instrument": "timpani",     "famille": "percussion" },
+    { "id": "p10", "nom": "Contrebasses", "instrument": "double_bass", "famille": "strings" }
+  ]
+}

@@ -1,0 +1,12 @@
+[project]
+name = "orchestra-suite"
+version = "2.1.0"
+description = "Outils locaux de préparation MIDI, de mixage orchestral et de reconnaissance de texte"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "slow: tests sur fichiers réels volumineux (désactivables avec -m 'not slow')",
+]
